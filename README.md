@@ -1,6 +1,6 @@
 # Library Lending CLI (MySQL)
 
-[![CI Tests](https://img.shields.io/github/actions/workflow/status/cihat-kose/library-lending-cli/ci.yml?branch=master&style=for-the-badge&label=CI%20Tests&logo=github)](https://github.com/cihat-kose/library-lending-cli/actions/workflows/ci.yml)
+[![CI Tests](https://img.shields.io/github/actions/workflow/status/cihat-kose/library-lending-mysql-cli/ci.yml?branch=master&style=for-the-badge&label=CI%20Tests&logo=github)](https://github.com/cihat-kose/library-lending-mysql-cli/actions/workflows/ci.yml)
 [![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![MySQL](https://img.shields.io/badge/MySQL-8.0%2B-4479A1?style=for-the-badge&logo=mysql&logoColor=white)](https://www.mysql.com/)
 [![Interface](https://img.shields.io/badge/Interface-CLI-222222?style=for-the-badge&logo=gnubash&logoColor=white)](https://docs.python.org/3/library/argparse.html)
@@ -20,8 +20,8 @@ This is a demo and coursework application, not a live library system. Its databa
 Requirements: Python 3.11 or newer, MySQL Server 8.0 or newer, and a local MySQL account. MySQL Server must be installed and running; MySQL Workbench alone is only a client and is not enough. Docker and cloud services are not required.
 
 ```powershell
-git clone https://github.com/cihat-kose/library-lending-cli.git
-cd library-lending-cli
+git clone https://github.com/cihat-kose/library-lending-mysql-cli.git
+cd library-lending-mysql-cli
 python -m venv .venv
 .venv\Scripts\python -m pip install --upgrade pip
 .venv\Scripts\python.exe -m pip install -r requirements.txt
@@ -66,7 +66,7 @@ The menu supports listing/searching books, viewing copies and borrowers, lending
 In PyCharm:
 
 1. Select the project `.venv` interpreter.
-2. Set `C:\Users\<you>\...\library-lending-cli` as the Working directory.
+2. Set `C:\Users\<you>\...\library-lending-mysql-cli` as the Working directory.
 3. Select the `Library Lending CLI` run configuration and run the `library_lending_cli` module with no parameters.
 
 The checked-in `.run/Library Lending CLI.run.xml` configuration uses the same entry point. The equivalent terminal command is `.venv\Scripts\python.exe -m library_lending_cli`.

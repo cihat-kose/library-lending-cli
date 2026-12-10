@@ -1,4 +1,4 @@
-# Library Lending CLI
+# Library Lending CLI (MySQL)
 
 [![CI Tests](https://img.shields.io/github/actions/workflow/status/cihat-kose/library-lending-cli/ci.yml?branch=master&style=for-the-badge&label=CI%20Tests&logo=github)](https://github.com/cihat-kose/library-lending-cli/actions/workflows/ci.yml)
 [![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
@@ -13,7 +13,7 @@ This is a demo and coursework application, not a live library system. Its databa
 
 ## Related implementation
 
-[`library-loan-management`](https://github.com/cihat-kose/library-loan-management) is a separate, server-free SQLite implementation. This repository is the MySQL implementation; their setup instructions and dependencies are intentionally different and should not be mixed.
+[`library-loan-management`](https://github.com/cihat-kose/library-loan-management) is a separate, server-free SQLite implementation of the same core book-lending workflow. This repository demonstrates a server-backed MySQL setup, while the related project demonstrates local SQLite storage without a database server. They are independent applications, not shared code; their schemas, setup instructions and dependencies are intentionally different and should not be mixed.
 
 ## Quick start
 

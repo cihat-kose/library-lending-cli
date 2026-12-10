@@ -1,4 +1,4 @@
-# Library Lending CLI
+# Library Lending CLI (MySQL)
 
 [![CI Tests](https://img.shields.io/github/actions/workflow/status/cihat-kose/library-lending-cli/ci.yml?branch=master&style=for-the-badge&label=CI%20Tests&logo=github)](https://github.com/cihat-kose/library-lending-cli/actions/workflows/ci.yml)
 [![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)

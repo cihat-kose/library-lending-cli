@@ -13,7 +13,7 @@ This is a demo and coursework application, not a live library system. Its databa
 
 ## Related implementation
 
-[`library-loan-management`](https://github.com/cihat-kose/library-loan-management) is a separate, server-free SQLite implementation of the same core book-lending workflow. This repository demonstrates a server-backed MySQL setup, while the related project demonstrates local SQLite storage without a database server. They are independent applications, not shared code; their schemas, setup instructions and dependencies are intentionally different and should not be mixed.
+[`library-lending-sqlite-cli`](https://github.com/cihat-kose/library-lending-sqlite-cli) is a separate, server-free SQLite implementation of the same core book-lending workflow. This repository demonstrates a server-backed MySQL setup, while the related project demonstrates local SQLite storage without a database server. They are independent applications, not shared code; their schemas, setup instructions and dependencies are intentionally different and should not be mixed.
 
 ## Quick start
 
